@@ -1,0 +1,273 @@
+{
+ "numero": 5,
+ "data": "13 dicembre 2026",
+ "quiz": [
+  {
+   "n": "1",
+   "ans": "A",
+   "text": "Con quale voto la Fed ha alzato i tassi il 9 dicembre?",
+   "opts": [
+    "12 a 0",
+    "7 a 5",
+    "9 a 3"
+   ],
+   "spiegazione": "12 a 0: decisione all'unanimità, nonostante le pressioni della Casa Bianca per un taglio."
+  },
+  {
+   "n": "2",
+   "ans": "A",
+   "text": "Quanto ha perso il FTSE MIB nella settimana 7–11 dicembre?",
+   "opts": [
+    "−1,32%",
+    "−3,16%",
+    "−0,26%"
+   ],
+   "spiegazione": "−1,32%, da 49.893 a 49.236 punti. −3,16% è l'S&P 500, −0,26% la sola seduta di lunedì."
+  },
+  {
+   "n": "3",
+   "ans": "B",
+   "text": "Dove vede la Fed il suo tasso a fine 2027 (mediana)?",
+   "opts": [
+    "4,1%",
+    "4,6%",
+    "3,6%"
+   ],
+   "spiegazione": "4,6%, cioè altri due rialzi da 0,25. Il 4,1% era la stima di settembre."
+  },
+  {
+   "n": "4",
+   "ans": "C",
+   "text": "L'inflazione USA di novembre, sull'anno, è:",
+   "opts": [
+    "2,9%",
+    "3,1%",
+    "3,7%"
+   ],
+   "spiegazione": "3,7%. Il 2,9% è l'inflazione «di fondo», senza energia e alimentari."
+  },
+  {
+   "n": "5",
+   "ans": "B",
+   "text": "Di quanto è sceso circa il Brent in settimana?",
+   "opts": [
+    "−0,5%",
+    "−7,5%",
+    "−20%"
+   ],
+   "spiegazione": "circa −7,5%, a 84,77 dollari: il minimo dal 7 agosto."
+  },
+  {
+   "n": "6",
+   "ans": "B",
+   "text": "Fino a quale quota di Avio può salire Leonardo?",
+   "opts": [
+    "18,04%",
+    "29,9%",
+    "51%"
+   ],
+   "spiegazione": "29,9%. Oggi Leonardo ha il 18,04% e ha escluso un'OPA."
+  },
+  {
+   "n": "7",
+   "ans": "A",
+   "text": "Il «dot plot» della Fed mostra:",
+   "opts": [
+    "le stime dei membri sui tassi",
+    "i prezzi dei bond",
+    "i posti di lavoro"
+   ],
+   "spiegazione": "ogni puntino è la stima di un membro della Fed sul livello dei tassi a fine anno."
+  },
+  {
+   "n": "8",
+   "ans": "C",
+   "text": "Un Btp con durata 8 anni; il rendimento scende di 0,1 punti. Il prezzo:",
+   "opts": [
+    "−0,8%",
+    "invariato",
+    "+0,8% circa"
+   ],
+   "spiegazione": "prezzo ≈ − durata × variazione del rendimento = −8 × (−0,1%) = +0,8% circa."
+  }
+ ],
+ "vf": [
+  {
+   "n": "1",
+   "ans": "V",
+   "text": "Mercoledì 9 dicembre la Fed ha alzato i tassi di 0,25 punti.",
+   "spiegazione": "+0,25 punti, al 4,00–4,25%: secondo rialzo in tre riunioni."
+  },
+  {
+   "n": "2",
+   "ans": "F",
+   "text": "Nella settimana l'S&P 500 ha guadagnato il 3,2%.",
+   "spiegazione": "l'S&P 500 ha perso il 3,2%; +3,2% è il guadagno da inizio anno."
+  },
+  {
+   "n": "3",
+   "ans": "F",
+   "text": "Con la trimestrale Nvidia ha corretto i conti già pubblicati.",
+   "spiegazione": "i controlli sono «non efficaci», ma i conti non sono stati corretti: ricavi e utili confermati."
+  },
+  {
+   "n": "4",
+   "ans": "V",
+   "text": "Giovedì 10 dicembre il Dow Jones ha perso oltre 1.500 punti.",
+   "spiegazione": "−1.586,58 punti (−3,1%) a 49.148,59."
+  },
+  {
+   "n": "5",
+   "ans": "V",
+   "text": "Nella settimana il rendimento del Btp a 10 anni è sceso.",
+   "spiegazione": "dal 4,23% al 4,14%: quindi il prezzo dei Btp è salito."
+  },
+  {
+   "n": "6",
+   "ans": "F",
+   "text": "A ottobre la produzione industriale italiana è calata rispetto a un anno prima.",
+   "spiegazione": "è salita dell'1,2% su ottobre 2025 (+0,2% su settembre)."
+  },
+  {
+   "n": "7",
+   "ans": "F",
+   "text": "Venerdì il petrolio Brent ha chiuso ai massimi da agosto.",
+   "spiegazione": "ai minimi da agosto: 84,77 dollari, −6% nella sola seduta di venerdì."
+  },
+  {
+   "n": "8",
+   "ans": "V",
+   "text": "Un ETF obbligazionario «hedged» toglie il rischio di cambio, non quello dei tassi.",
+   "spiegazione": "la copertura neutralizza il cambio; se i tassi salgono, il prezzo dei bond scende lo stesso."
+  }
+ ],
+ "cruciverba": {
+  "righe": 14,
+  "colonne": 16,
+  "griglia": [
+   ".B....M.......A.",
+   ".R..O.AVIO....Z.",
+   "TENARIS....M..I.",
+   ".N..O.E.BROADCOM",
+   ".T....R....N..N.",
+   "..L..TASSO.O..E.",
+   "BCE...T....P.P..",
+   "..OBBLIGAZIONE..",
+   "..N........L.T.P",
+   "MIAMI.DURATA.R.A",
+   "..R.S........O.C",
+   "FED.T.....RIALZO",
+   "..ORACLE.....I..",
+   "....T...SHUTDOWN"
+  ],
+  "orizzontali": [
+   [
+    5,
+    4,
+    "Razzi e lanciatori: Leonardo può salire fino al 29,9%"
+   ],
+   [
+    6,
+    7,
+    "Tubi d'acciaio: venerdì la peggiore del FTSE MIB"
+   ],
+   [
+    8,
+    8,
+    "Chip: ricavi dall'IA +245% nel trimestre"
+   ],
+   [
+    10,
+    5,
+    "Il prezzo del denaro"
+   ],
+   [
+    11,
+    3,
+    "Decide sui tassi dell'euro giovedì 17 dicembre"
+   ],
+   [
+    13,
+    12,
+    "Titolo di debito: paga cedole e rimborsa a scadenza"
+   ],
+   [
+    15,
+    5,
+    "La città del G20 di lunedì e martedì"
+   ],
+   [
+    17,
+    6,
+    "Dice quanto un'obbligazione è sensibile ai tassi"
+   ],
+   [
+    18,
+    3,
+    "La banca centrale USA: mercoledì tassi +0,25"
+   ],
+   [
+    19,
+    6,
+    "Il contrario di ribasso"
+   ],
+   [
+    20,
+    6,
+    "Colosso del software che presenta i conti lunedì sera"
+   ],
+   [
+    21,
+    8,
+    "Chiusura degli uffici federali USA, evitata venerdì"
+   ]
+  ],
+  "verticali": [
+   [
+    1,
+    5,
+    "Il petrolio di riferimento europeo: 84,77 dollari"
+   ],
+   [
+    2,
+    8,
+    "Il marchio del Tridente: nuovo piano di Stellantis"
+   ],
+   [
+    3,
+    6,
+    "Quota del capitale di una società"
+   ],
+   [
+    4,
+    3,
+    "Il metallo giallo: circa 3.730 dollari l'oncia"
+   ],
+   [
+    7,
+    8,
+    "La gira il nostro Governatore per alzare o abbassare i tassi"
+   ],
+   [
+    9,
+    8,
+    "Il gruppo della difesa che non lancerà un'OPA su Avio"
+   ],
+   [
+    12,
+    8,
+    "In una settimana il Brent ha perso il 7,5%"
+   ],
+   [
+    14,
+    4,
+    "Il paccista con la canna da pesca"
+   ],
+   [
+    16,
+    5,
+    "Ha misurato la produzione industriale: +1,2% in un anno"
+   ]
+  ]
+ }
+}
